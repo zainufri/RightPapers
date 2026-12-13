@@ -1,0 +1,12 @@
+Repository name:  RightPapers
+
+Description (About box):
+A bilingual (EN/ID) paper catalog for design students. Browse papers by project, see specs and photos, and view real-size stack thickness.
+
+Website (About box):  https://<your-username>.github.io/RightPapers/
+
+Topics:
+paper, graphic-design, visual-communication, design-students, printing, packaging-design, catalog, bilingual, indonesia, vanilla-js, single-file, github-pages
+
+Suggested first commit message:  Initial release: RightPapers paper catalog
+Suggested release tag:           v1.0.0
