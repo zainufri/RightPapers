@@ -3,7 +3,7 @@
 **A bilingual (English / Indonesian) paper catalog for design students.**
 Pick a project, choose a paper, and see its specs, photo and real-size stack thickness.
 
-**Live demo:** `https://<your-username>.github.io/RightPapers/` (after enabling GitHub Pages, see below)
+**Live demo:** `https://zainufri.github.io/RightPapers/` (after enabling GitHub Pages, see below)
 
 ## Features
 
